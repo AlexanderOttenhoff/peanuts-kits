@@ -427,7 +427,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100CA9002322000	SteamWorld Dig 2	yes	0.2.3		custom		Untested		shaders	
 0100CAA026246000	Warhammer Survivors	yes	0.2.3		unity		Untested		shaders	
 0100CAC01C2E4000	Mighty Morphin Power Rangers: Rita's Rewind	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-0100CB000A142000	Phoenix Wright: Ace Attorney Trilogy	yes	0.2.3		unity	3	Untested		shaders	
+0100CB000A142000	Phoenix Wright: Ace Attorney Trilogy	yes	0.2.3		unity	3	Supported		shaders	Adreno 740 (turnip)
 0100CBF022E18000	NBA 2K26	yes	0.2.3		custom		1.03: Supported, 1.10: Untested		options,recommend,fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100CC80140F8000	TRIANGLE STRATEGY	yes	0.2.3		ue4		Supported		recommend,fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 0100CCF012E9A000	ENDER LILIES: Quietus of the Knights	yes	0.2.3		ue4		Untested		shaders	

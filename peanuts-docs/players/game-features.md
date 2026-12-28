@@ -326,7 +326,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Persona 5 Royal (Asia) | `01004B10157F2000` | Released | 0.2.3 | - | 1 | Experimental | - | fps, aspect, shaders | Adreno 750 (turnip), Adreno 829 (qualcomm), Adreno 829 (turnip) |
 | Persona 5 Strikers | `0100801011C3E000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Persona 5 Tactica | `010087701B092000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| Phoenix Wright: Ace Attorney Trilogy | `0100CB000A142000` | Released | 0.2.3 | - | 3 | Untested | - | shaders | - |
+| Phoenix Wright: Ace Attorney Trilogy | `0100CB000A142000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |
 | Phoenotopia: Awakening | `01005E100A4F0000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 650 (turnip) |
 | Pic-a-Pix Deluxe | `01005F900416E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Pic-a-Pix Pieces | `010065500C980000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
