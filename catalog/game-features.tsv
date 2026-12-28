@@ -56,7 +56,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01001F5010DFA000	Pokémon Legends: Arceus	yes	0.2.3		custom		Supported		fps,aspect,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010020400E1C2000	Raging Loop	yes	0.2.3		unity		Untested		shaders	
 010020D01AD24000	ANIMAL WELL	yes	0.2.3		custom		Experimental		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
-010020D01B890000	Apollo Justice: Ace Attorney Trilogy	yes	0.2.3		custom		Untested		shaders	
+010020D01B890000	Apollo Justice: Ace Attorney Trilogy	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
 0100210019428000	Prince of Persia: The Lost Crown	yes	0.2.3		unity	2	Supported		shaders	Adreno 740 (turnip)
 0100217023F6C000	Well Dweller	yes	0.2.3		custom		Untested		shaders	
 010021A0197BA000	Picross S9	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)

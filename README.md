@@ -60,7 +60,7 @@ app. In the app, Library › Kits shows each game's kit, its version and what ch
 | Animal Crossing: New Horizons | `01006F8002326000` | 3.0.3 | Supported | [1.1.5](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01006F8002326000) | Yes |  |
 | ANIMAL WELL | `010020D01AD24000` | 1.0.10 | Experimental | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020D01AD24000) | No |  |
 | AO Tennis 2 | `010047000E9AA000` | 1.7.0 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010047000E9AA000) | No | <a href="https://github.com/intermission88"><img src="https://img.shields.io/badge/intermission88-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="intermission88"></a> |
-| Apollo Justice: Ace Attorney Trilogy | `010020D01B890000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020D01B890000) | No |  |
+| Apollo Justice: Ace Attorney Trilogy | `010020D01B890000` | 1.0.1 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010020D01B890000) | No |  |
 | ASTLIBRA Revision | `0100F8D01A06E000` | 1.1.0 | Supported | [1.0.2](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100F8D01A06E000) | No | <a href="https://github.com/ydorb-design"><img src="https://img.shields.io/badge/ydorb--design-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="ydorb-design"></a> |
 | Astral Chain | `01007300020FA000` | 1.0.1 | Supported | [1.1.3](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01007300020FA000) | No |  |
 | ASTRONEER | `0100E63013E60000` | 1.45.1.0 | Untested | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100E63013E60000) | No |  |
