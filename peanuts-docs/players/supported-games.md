@@ -55,7 +55,7 @@ This is the best of all GPUs. The app shows it for yours. [Tell us how a game ru
 | Biomutant | `01004BA017CD6000` | ? | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004BA017CD6000) | No | <a href="https://github.com/stiben7"><img src="https://img.shields.io/badge/stiben7-181717?style=flat-square&logo=github&logoColor=white" style="vertical-align: middle;" alt="stiben7"></a> |
 | BioShock Infinite: The Complete Edition | `0100D560102C8000` | 1.0.1 | Supported | [1.0.1](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100D560102C8000) | No |  |
 | Blasphemous | `0100698009C6E000` | 1.0.8 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100698009C6E000) | No |  |
-| Blasphemous 2 | `010040801A4C8000` | 1.0.8 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010040801A4C8000) | No |  |
+| Blasphemous 2 | `010040801A4C8000` | 1.0.8 | Supported | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/010040801A4C8000) | No |  |
 | BLAZBLUE CENTRALFICTION Special Edition | `0100EE800C93E000` | 1.0.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/0100EE800C93E000) | No |  |
 | Bloodstained: Curse of the Moon | `01004B800AF5A000` | 1.1.1 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004B800AF5A000) | No |  |
 | Bloodstained: Curse of the Moon 2 | `01004680124E6000` | 1.3.2 | Untested | [1.0.0](https://github.com/davdxpx/peanuts-kits/tree/main/kits/01004680124E6000) | No |  |

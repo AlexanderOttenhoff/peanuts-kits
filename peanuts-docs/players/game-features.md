@@ -74,7 +74,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Biomutant | `01004BA017CD6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | BioShock Infinite: The Complete Edition | `0100D560102C8000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip), Adreno 750 (qualcomm) |
 | Blasphemous | `0100698009C6E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Blasphemous 2 | `010040801A4C8000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| Blasphemous 2 | `010040801A4C8000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | BLAZBLUE CENTRALFICTION Special Edition | `0100EE800C93E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon | `01004B800AF5A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon 2 | `01004680124E6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
