@@ -87,7 +87,10 @@ package = "v458752"
 romfs_marker = "Data/StreamingAssets/aa/Switch/ff6_bgm_60_assets_all.bundle"
 shader_note = "FINAL FANTASY VI (Pixel Remaster) shaders: 3753 programs from 23 shader containers (3742 in the RomFS's Unity bundles and assets, 11 GLSLC outputs in main) (provisional profile)"
 baseline = 0
-builds = ["v458752\t1.2.1_5\tmain=e77331aa7883b5886f853491d38d61ef\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9"]
+builds = [
+    "v393216\t1.2.1\tmain=e77331aa7883b5886f853491d38d61ef\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+    "v458752\t1.2.1_5\tmain=e77331aa7883b5886f853491d38d61ef\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+]
 android_builds = []
 cheats = ["cheats/E77331AA7883B588.txt"]
 devtools = []
