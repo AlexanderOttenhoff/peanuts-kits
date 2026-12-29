@@ -276,7 +276,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010085500130A000	LEGO CITY UNDERCOVER	yes	0.2.3		custom		Experimental		shaders	Adreno 740 (turnip)
 010086A022444000	BALL x PIT	yes	0.2.3		custom		1.308: Supported, 1.293: Untested		recommend,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010087701B092000	Persona 5 Tactica	yes	0.2.3		unity		Supported		fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
-010088401495E000	THE HOUSE OF THE DEAD: Remake	yes	0.2.3		custom		1.0.0: Untested, 1.1.0: Experimental		recommend,shaders	Adreno 730 (turnip)
+010088401495E000	THE HOUSE OF THE DEAD: Remake	yes	0.2.3		custom		1.0.0: Supported, 1.1.0: Experimental		recommend,shaders	Adreno 730 (turnip), Adreno 830 (turnip)
 010089701567A000	Picross S GENESIS & Master System edition	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010089B00D09C000	AI: THE SOMNIUM FILES	yes	0.2.3		unity		Untested		shaders	
 010089B01AB44000	SPY×ANYA Operation Memories	yes	0.2.3		unity		Experimental		shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)

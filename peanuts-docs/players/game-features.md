@@ -487,7 +487,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Binding of Isaac: Rebirth | `01009BC00C38A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | The Great Ace Attorney Chronicles | `010036E00FB20000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 830 (turnip), Adreno 740 (turnip) |
 | THE HOUSE OF THE DEAD 2: Remake | `01007A3024D10000` | Released | 0.2.3 | - | - | 1.0.0: Verified, 1.0.2: Experimental | - | recommend, shaders | Adreno 730 (turnip), Adreno 830 (turnip) |
-| THE HOUSE OF THE DEAD: Remake | `010088401495E000` | Released | 0.2.3 | - | - | 1.0.0: Untested, 1.1.0: Experimental | - | recommend, shaders | Adreno 730 (turnip) |
+| THE HOUSE OF THE DEAD: Remake | `010088401495E000` | Released | 0.2.3 | - | - | 1.0.0: Supported, 1.1.0: Experimental | - | recommend, shaders | Adreno 730 (turnip), Adreno 830 (turnip) |
 | The Hundred Line -Last Defense Academy- | `010093C0215B4000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (qualcomm), Adreno 740 (turnip) |
 | The Legend of Heroes: Trails beyond the Horizon | `01007B102141A000` | Released | 0.2.3 | - | - | Supported | d16-pass-end | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | The Legend of Heroes: Trails from Zero | `01001920156C2000` | Released | 0.3.0 | kit.guest_vulkan | - | Supported | guest-vulkan | shaders | Adreno 740 (turnip) |
