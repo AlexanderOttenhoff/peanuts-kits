@@ -135,7 +135,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | Dome Keeper | `0100316025376000` | Released | 0.2.3 | - | - | Supported | - | recommend, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Donkey Kong Country Returns HD | `01009D901BC56000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip) |
 | Donkey Kong Country: Tropical Freeze | `0100C1F0051B6000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
-| DOOM 3 | `010029D00E740000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
+| DOOM 3 | `010029D00E740000` | Released | 0.2.3 | - | - | Broken | - | shaders | Adreno 732 (turnip) |
 | DOOM Eternal | `0100B1A00D8CE000` | Released | 0.2.3 | - | 2 | Supported | patches | options, recommend, fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 732 (turnip), Adreno 840 (turnip), Adreno 830 (turnip) |
 | Doraemon Story of Seasons | `010073700E412000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Doraemon Story of Seasons - Friends of the Great Kingdom | `01009B50139A8000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |

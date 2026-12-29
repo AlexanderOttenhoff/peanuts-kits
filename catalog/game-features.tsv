@@ -75,7 +75,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010029A0250DE000	Dark Auction	yes	0.2.3		unity	3	Supported	patches	fps,shaders	Adreno 740 (turnip)
 010029B0118E8000	Need For Speed™ Hot Pursuit Remastered	yes	0.2.3		custom		Verified	patches	fps,shaders	Adreno 735 (qualcomm), Adreno 735 (turnip)
 010029B018432000	Ghost Trick: Phantom Detective	yes	0.2.3		custom		Untested		shaders	
-010029D00E740000	DOOM 3	yes	0.2.3		custom		Untested		shaders	
+010029D00E740000	DOOM 3	yes	0.2.3		custom		Broken		shaders	Adreno 732 (turnip)
 01002A000CD48000	Resident Evil 6	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002B00111A2000	Hyrule Warriors: Age of Calamity	yes	0.2.3		custom		Supported	patches	fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
 01002B30028F6000	Celeste	yes	0.2.3		custom		Supported		shaders	Adreno 740 (turnip)
