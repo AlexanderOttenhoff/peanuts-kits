@@ -169,7 +169,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 010054B01AD92000	Unicorn Overlord (Asia)	yes	0.2.3		custom		Supported		shaders	Adreno 750 (turnip), Adreno 730 (turnip)
 010055D009F78000	Fire Emblem: Three Houses	yes	0.2.3		custom		Experimental	patches	fps,aspect,shaders	Adreno 740 (qualcomm), Adreno 740 (turnip)
 0100563010E0C000	WarioWare: Get It Together!	yes	0.2.3		custom		Experimental		shaders	Adreno 740 (turnip)
-010056B015FE8000	NieR:Automata The End of YoRHa Edition	yes	0.2.3		custom		1.0.3: Untested, 1.0.2: Supported	patches	fps,shaders	Adreno 740 (turnip)
+010056B015FE8000	NieR:Automata The End of YoRHa Edition	yes	0.2.3		custom		1.0.3: Verified, 1.0.2: Supported	patches	fps,shaders	Adreno 740 (turnip), Adreno 830 (turnip)
 010057A01E4D4000	TSUKIHIME A piece of blue glass moon	yes	0.2.3		custom		Untested		shaders	
 010057D0021E8000	Shovel Knight: Treasure Trove	no	0.2.3		custom		Supported		shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
 010057D006492000	OCTOPATH TRAVELER	yes	0.2.3		ue4		Supported	patches	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm), Adreno 750 (turnip), Adreno 750 (qualcomm)
