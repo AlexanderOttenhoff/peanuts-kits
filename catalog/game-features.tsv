@@ -254,7 +254,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 01007960049A0000	Bayonetta 2	yes	0.2.3		custom		Supported		shaders	
 01007A2027548000	Trails in the Sky 2nd Chapter	yes	0.2.3		custom		Supported	d16-pass-end	options,recommend,shaders	Adreno 650 (turnip), Adreno 650 (qualcomm), Adreno 740
 01007A3009184000	Princess Peach: Showtime!	yes	0.2.3		ue5	3	Verified		shaders	Adreno 740 (turnip)
-01007A3024D10000	THE HOUSE OF THE DEAD 2: Remake	yes	0.2.3		unity		1.0.0: Untested, 1.0.2: Experimental		recommend,shaders	Adreno 730 (turnip)
+01007A3024D10000	THE HOUSE OF THE DEAD 2: Remake	yes	0.2.3		unity		1.0.0: Verified, 1.0.2: Experimental		recommend,shaders	Adreno 730 (turnip), Adreno 830 (turnip)
 01007A800D520000	Refunct	yes	0.2.3		ue4		Untested		recommend,shaders	
 01007AB012872000	NOBUNAGA'S AMBITION: Awakening (Asian version)	yes	0.2.3		custom		Untested		recommend,shaders	
 01007B102141A000	The Legend of Heroes: Trails beyond the Horizon	yes	0.2.3		custom		Supported	d16-pass-end	fps,shaders	Adreno 740 (turnip), Adreno 740 (qualcomm)
