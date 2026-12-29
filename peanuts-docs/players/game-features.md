@@ -78,7 +78,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | BLAZBLUE CENTRALFICTION Special Edition | `0100EE800C93E000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon | `01004B800AF5A000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
 | Bloodstained: Curse of the Moon 2 | `01004680124E6000` | Released | 0.2.3 | - | - | Untested | - | shaders | - |
-| Bloodstained: Ritual of the Night | `0100BF500207C000` | Released | 0.2.3 | - | - | Untested | - | fps, shaders | - |
+| Bloodstained: Ritual of the Night | `0100BF500207C000` | Released | 0.2.3 | - | - | Broken | - | fps, shaders | Adreno 840 (turnip) |
 | Bluey: The Videogame | `01008C2019598000` | Released | 0.2.3 | - | - | Supported | - | shaders, prewarm | Adreno 740 (turnip), Adreno 740 (qualcomm) |
 | Boomerang Fu | `010081A00EE62000` | Released | 0.2.3 | - | - | Supported | - | shaders | Adreno 750 (turnip) |
 | Borderlands 3 Ultimate Edition | `01009970122E4000` | Released | 0.2.3 | - | - | Supported | - | fps, shaders | Adreno 740 (turnip), Adreno 740 (qualcomm) |
