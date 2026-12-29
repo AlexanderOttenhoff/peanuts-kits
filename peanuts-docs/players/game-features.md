@@ -498,7 +498,7 @@ Machine-readable version: [catalog/game-features.tsv](../../catalog/game-feature
 | The Legend of Zelda: Echoes of Wisdom | `01008CF01BAAC000` | Released | 0.2.3 | - | - | Supported | patches, firmware-fonts | fps, aspect, shaders | - |
 | The Legend of Zelda: Link's Awakening | `01006BB00C6F0000` | Released | 0.2.3 | - | - | Supported | patches, extra-py | fps, aspect, shaders, prewarm | Adreno 740, Adreno 740 (turnip) |
 | The Legend of Zelda: Skyward Sword HD | `01002DA013484000` | Released | 0.2.3 | - | - | Supported | - | fps, aspect, shaders, prewarm | Adreno 740 (turnip) |
-| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | Released | 0.2.3 | - | - | Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 830 (turnip), Adreno 825 (turnip), Adreno 840 (turnip) |
+| The Legend of Zelda: Tears of the Kingdom | `0100F2C0115B6000` | Released | 0.2.3 | - | - | Supported | patches | fps, aspect, shaders | Adreno 740 (turnip), Adreno 830 (turnip), Adreno 825 (turnip), Adreno 840 (turnip), PowerVR BXM-8-256 (imagination) |
 | The Mortuary Assistant | `010068201A48C000` | Released | 0.2.3 | - | - | Supported | - | shaders | Mali-G720 (panvk) |
 | The Rogue Prince of Persia | `01008D9022462000` | Released | 0.2.3 | - | 3 | Supported | - | fps, shaders | Adreno 740 (turnip) |
 | The Stretchers | `0100AA400A238000` | Released | 0.2.3 | - | 3 | Supported | - | shaders | Adreno 740 (turnip) |

@@ -500,7 +500,7 @@ title_id	name	released	min_app	needs	engine	engine_baseline	tested	requirements	
 0100F0C011A68000	Tales from the Borderlands	yes	0.2.3		custom	3	Untested		shaders	
 0100F2200C984000	Mortal Kombat 11	yes	0.2.3		custom		Untested	patches	options,recommend,shaders	
 0100F28011892000	Overcooked! All You Can Eat	yes	0.2.3		unity	3	Supported		shaders	Adreno 740 (turnip)
-0100F2C0115B6000	The Legend of Zelda: Tears of the Kingdom	yes	0.2.3		custom		Supported	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 830 (turnip), Adreno 825 (turnip), Adreno 840 (turnip)
+0100F2C0115B6000	The Legend of Zelda: Tears of the Kingdom	yes	0.2.3		custom		Supported	patches	fps,aspect,shaders	Adreno 740 (turnip), Adreno 830 (turnip), Adreno 825 (turnip), Adreno 840 (turnip), PowerVR BXM-8-256 (imagination)
 0100F3400332C000	Xenoblade Chronicles 2 (Japan)	yes	0.2.3		custom		Supported		fps,shaders	Adreno 840 (turnip), Adreno 840 (qualcomm)
 0100F4001E3A0000	Ys Memoire: The Oath in Felghana	yes	0.2.3		custom	3	Supported		shaders	Adreno 740 (turnip)
 0100F43008C44000	Pokémon Legends: Z-A	yes	0.2.3		custom		Supported	patches	recommend,fps,shaders,prewarm	Adreno 740 (turnip), Adreno 740 (qualcomm)
