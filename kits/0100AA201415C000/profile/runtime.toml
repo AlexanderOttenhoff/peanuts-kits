@@ -7,11 +7,11 @@ family = "unity_modern"
 preset = "unity_modern_v1"
 
 [memory]
-mem_reserve = 5368709120
-mem_alias = 4697620480
+mem_reserve = 18253611008
+mem_alias = 17179869184
 sys_resource = 16777216
-app_pool = 2147483648
-mem_stack = 268435456
+app_pool = 3444572160
+mem_stack = 671088640
 mem_used = 67108864
 address_space_bits = 36
 stdalloc_cap = 0
@@ -87,7 +87,10 @@ package = "v393216"
 romfs_marker = "Data/StreamingAssets/aa/Switch/ff5_bgm_55_assets_all.bundle"
 shader_note = "FINAL FANTASY V shaders"
 baseline = 0
-builds = ["v393216\t1.2.0_5\tmain=398e519cea82a9bd850888b1b04fccbc\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9"]
+builds = [
+    "v327680\t1.2.0\tmain=398e519cea82a9bd850888b1b04fccbc\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+    "v393216\t1.2.0_5\tmain=398e519cea82a9bd850888b1b04fccbc\tsubsdk0=c781dd63daf0ddcdb9975da50a198f93\tsdk=2aef2cffb104ee7c9e212fd2f4c731e9",
+]
 android_builds = []
 cheats = []
 devtools = []

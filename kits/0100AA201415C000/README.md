@@ -11,13 +11,15 @@ The Pixel Remaster, update 1.2.0_5 (v393216) over the base game. Unity 2020.3.37
 | Setting | Why |
 |---|---|
 | `sys_resource 0x1000000` | The NPDM declares 16 MB of system resource, enabling virtual address memory |
-| `mem_reserve 0x140000000`, `mem_alias 0x118000000`, `mem_stack 0x10000000` | The 5 GB guest layout, with 4.38 GB available for alias regions on iOS |
-| `app_pool 0x80000000` | A 2 GB application pool leaves room beside StandardAllocator's reservation for Unity's other address regions; the survey's 3.21 GB pool exceeded the iOS alias region in gameplay |
+| `mem_reserve 0x440000000`, `mem_alias 0x400000000`, `mem_stack 0x28000000` | [FINAL FANTASY](../01000EA014150000/README.md#memory)'s values (same `sdk` and `subsdk0`), where the smaller regions crashed on area loads; not measured on this game |
+| `app_pool 0xCD500000` | FINAL FANTASY's value, the survey's 3.21 GB pool; it fits the 16 GB alias region |
 | `depth_mode zero` | The game calls `nvnDeviceSetDepthMode` with near = 0; offline pipeline bases must use that convention |
 
 There are no game-specific patches, frame-rate overrides or graphics switches. The existing function-matched SDK rules reduce the address-region node area and align large regions to 2 MB ([SDK address-region rules](../../../peanuts-docs/reference/memory.md#the-sdks-address-region-node-area)). Its `sdk` build is shared with [Chained Echoes](../0100C510166F0000/README.md).
 
 ## Memory
+
+The measurements below are the Mac port's, with the 4.38 GB alias region and 2 GB pool it used for iOS. Kit 1.1.0 no longer uses those values.
 
 - **Resolved profile guess:** with the survey's 3.21 GB pool, StandardAllocator reserves 3.14 GB at alias +0.06 GB. The initial 15-second check reaches +4.20 GB, but the opening and world-map run reaches at least +4.76 GB. The Mac's default 64 GB alias region accommodates that; the profile's iOS region does not. The final pool is 2 GB, rather than increasing the iOS reservation or adding a game-code cut.
 - The first run's resident memory settled at 1,830 MB, with 660 MB allocated by Metal, through frames 23,700–26,700 on the world map. Map loads add allocations; no claim is made about a long session.

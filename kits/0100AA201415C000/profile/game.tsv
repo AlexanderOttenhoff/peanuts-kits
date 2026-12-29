@@ -12,6 +12,7 @@ ipa	FinalFantasyV.ipa
 app_category	public.app-category.games
 
 # ---- Versions ----
+build	v327680	1.2.0	main=398e519cea82a9bd850888b1b04fccbc	subsdk0=c781dd63daf0ddcdb9975da50a198f93	sdk=2aef2cffb104ee7c9e212fd2f4c731e9
 build	v393216	1.2.0_5	main=398e519cea82a9bd850888b1b04fccbc	subsdk0=c781dd63daf0ddcdb9975da50a198f93	sdk=2aef2cffb104ee7c9e212fd2f4c731e9
 package	v393216
 shader_versions	v393216
@@ -23,16 +24,13 @@ romfs_marker	Data/StreamingAssets/aa/Switch/ff5_bgm_55_assets_all.bundle
 zip_store	.bundle:.dat:.json:.png:.ress:.metallib
 
 # ---- Memory ----
-# NPDM: 16 MB of system resource, enabling virtual address memory. No heap set.
-# With the 3.21 GB survey pool, StandardAllocator reserves 3.14 GB; the initial
-# 15-second check reaches alias +4.20 GB, but gameplay reaches at least +4.76 GB.
-# Report a 2 GB pool so StandardAllocator leaves room for Unity's other regions.
-# Its reservation is then 1.94 GB; a saved-map load reaches alias +3.26 GB of 4.38.
-# Device testing remains open. See README.md for the Mac layout check.
-mem_reserve	0x140000000
-mem_alias	0x118000000
-mem_stack	0x10000000
-app_pool	0x80000000
+# FINAL FANTASY (Pixel Remaster)'s values (01000EA014150000), which ships the same sdk and subsdk0 builds: there a 4.375 GB alias region and a 256 MB
+# stack, the values this profile had for iOS, crashed on area loads. Not measured on this game. The NPDM declares 16 MB of system resource.
+# mem_reserve = 0x10000000 + mem_alias + mem_stack + 0x8000000.
+mem_reserve	0x440000000
+mem_alias	0x400000000
+mem_stack	0x28000000
+app_pool	0xCD500000
 sys_resource	0x1000000
 
 # ---- Shader split ----
